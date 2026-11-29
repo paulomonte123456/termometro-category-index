@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T13:19:08.965Z",
+  "generatedAt": "2026-11-29T23:59:46.902Z",
   "posts": {
     "blog-post-101076228142832429": {
       "primary": "festival-de-veneza",
@@ -5489,6 +5489,13 @@
         "noticias-do-dia"
       ],
       "path": "/cinema-eacute-tudo-isso---blog/em-busca-do-oscar-de-melhor-filme-netflix-vai-deixar-la-bola-negra-com-uma-janela-de-3-semanas-nos-cinemas"
+    },
+    "blog-post-791670078100920520": {
+      "primary": "bastidores",
+      "categories": [
+        "bastidores"
+      ],
+      "path": "/cinema-eacute-tudo-isso---blog/guillermo-del-toro-conta-que-james-cameron-quase-bateu-em-harvey-weinstein-com-a-estatueta-do-oscar-de-melhor-edicao-por-titanic"
     },
     "blog-post-793190655879856551": {
       "primary": "cobertura-oscar",
