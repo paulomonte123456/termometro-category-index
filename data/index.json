@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T09:59:14.582Z",
+  "generatedAt": "2026-12-02T07:52:26.112Z",
   "posts": {
     "blog-post-101076228142832429": {
       "primary": "festival-de-veneza",
@@ -359,6 +359,13 @@
       ],
       "path": "/cinema-eacute-tudo-isso---blog/frankenstein-uma-batalha-apos-a-outra-e-wicked-parte-2-sao-vencedores-do-costume-designers-guild-awards-2026-a-premiacao-do-sindicato-dos-figurinistas"
     },
+    "blog-post-141166212833943323": {
+      "primary": "premiacao-preoscar",
+      "categories": [
+        "premiacao-preoscar"
+      ],
+      "path": "/cinema-eacute-tudo-isso---blog/tudo-pode-ser-visto-vence-o-new-york-film-critics-circle-awards-2026"
+    },
     "blog-post-142439830254635771": {
       "primary": "premiacao-preoscar",
       "categories": [
@@ -638,6 +645,13 @@
         "premiacao-preoscar"
       ],
       "path": "/cinema-eacute-tudo-isso---blog/uma-batalha-apos-a-outra-vence-como-melhor-filme-no-las-vegas-film-critics-society-awards-2025-amanda-seyfried-leva-como-melhor-atriz-por-o-testamento-de-ann-lee"
+    },
+    "blog-post-181954335443410420": {
+      "primary": "bastidores",
+      "categories": [
+        "bastidores"
+      ],
+      "path": "/cinema-eacute-tudo-isso---blog/quentin-tarantino-volta-atras-e-diz-que-esta-aberto-com-a-ideia-de-fazer-mais-de-10-filmes"
     },
     "blog-post-182581402820983545": {
       "primary": "bastidores",
@@ -2207,6 +2221,13 @@
       ],
       "path": "/cinema-eacute-tudo-isso---blog/frankenstein-quarteto-fantastico-primeiros-passos-e-uma-batalha-apos-a-outra-sao-os-grandes-vencedores-do-art-directors-guild-awards-2026-a-premiacao-do-sindicato-dos-diretores-de-arte"
     },
+    "blog-post-357474874604079983": {
+      "primary": "in-memoriam",
+      "categories": [
+        "in-memoriam"
+      ],
+      "path": "/cinema-eacute-tudo-isso---blog/adeus-michael-caine"
+    },
     "blog-post-359122298799423423": {
       "primary": "cobertura-oscar",
       "categories": [
@@ -2262,6 +2283,13 @@
         "cobertura-oscar"
       ],
       "path": "/cinema-eacute-tudo-isso---blog/faltam-95-dias-para-o-oscar-2026"
+    },
+    "blog-post-369032313193323970": {
+      "primary": "urgente",
+      "categories": [
+        "urgente"
+      ],
+      "path": "/cinema-eacute-tudo-isso---blog/behemoth-o-filme-sobre-um-compositor-de-trilha-sonora-nao-e-aceito-na-categoria-de-trilha-sonora-para-o-oscar-2027-diretor-diz-que-e-uma-questao-de-lobby-e-que-a-academia-teve-uma-atitude-medrosa"
     },
     "blog-post-369087105862606319": {
       "primary": "cobertura-oscar",
@@ -6595,6 +6623,13 @@
         "especial"
       ],
       "path": "/cinema-eacute-tudo-isso---blog/jessie-buckley-derruba-uma-sequencia-de-5-anos-onde-o-bafta-e-o-the-actor-awards-nao-concordaram-com-a-vencedora-de-melhor-atriz"
+    },
+    "blog-post-946248693198240281": {
+      "primary": "festival-de-berlim",
+      "categories": [
+        "festival-de-berlim"
+      ],
+      "path": "/cinema-eacute-tudo-isso---blog/willem-dafoe-sera-o-presidente-do-juri-do-festival-de-berlim-2027"
     },
     "blog-post-946719977650618882": {
       "primary": "cobertura-oscar",
