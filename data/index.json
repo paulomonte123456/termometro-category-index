@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T07:11:07.068Z",
+  "generatedAt": "2026-12-04T23:11:01.620Z",
   "posts": {
     "blog-post-101076228142832429": {
       "primary": "festival-de-veneza",
@@ -148,6 +148,13 @@
         "bastidores"
       ],
       "path": "/cinema-eacute-tudo-isso---blog/steven-spielberg-diz-que-tudo-pode-ser-visto-e-um-dos-documentarios-mais-extraordinarios-que-ele-viu-nas-ultimas-decadas"
+    },
+    "blog-post-121336521377256823": {
+      "primary": "premiacao-preoscar",
+      "categories": [
+        "premiacao-preoscar"
+      ],
+      "path": "/cinema-eacute-tudo-isso---blog/a-odisseia-quebra-recorde-e-lidera-com-19-indicacoes-o-critics-choice-awards-2027"
     },
     "blog-post-123049970414250852": {
       "primary": "cobertura-oscar",
@@ -6448,6 +6455,13 @@
         "bastidores"
       ],
       "path": "/cinema-eacute-tudo-isso---blog/peter-farrelly-diz-que-sylvester-stallone-adorou-eu-sou-o-rocky-e-que-sua-esposa-chorou-durante-o-filme-todo"
+    },
+    "blog-post-913427562885117013": {
+      "primary": "termometro-de-sexta",
+      "categories": [
+        "termometro-de-sexta"
+      ],
+      "path": "/cinema-eacute-tudo-isso---blog/os-maiores-indicados-da-historia-do-critics-choice-awards"
     },
     "blog-post-913547578765077377": {
       "primary": "exclusivo",
