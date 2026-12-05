@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T23:11:01.620Z",
+  "generatedAt": "2026-12-05T13:41:14.187Z",
   "posts": {
     "blog-post-101076228142832429": {
       "primary": "festival-de-veneza",
@@ -106,6 +106,13 @@
         "premiacao-preoscar"
       ],
       "path": "/cinema-eacute-tudo-isso---blog/elenco-e-equipe-de-michael-vao-receber-o-premio-tributo-musical-no-gotham-awards-2026"
+    },
+    "blog-post-116139036281478046": {
+      "primary": "premiacao-preoscar",
+      "categories": [
+        "premiacao-preoscar"
+      ],
+      "path": "/cinema-eacute-tudo-isso---blog/concrete-land-vence-como-melhor-documentario-no-ida-awards-2026"
     },
     "blog-post-116457780633177965": {
       "primary": "cobertura-oscar",
@@ -3291,6 +3298,13 @@
         "festival-de-toronto"
       ],
       "path": "/cinema-eacute-tudo-isso---blog/brasil-no-festival-de-toronto-2025-selecao-oficial-divulgada-com-destaque-para-o-agente-secreto-de-kleber-mendonca-filho-com-wagner-moura"
+    },
+    "blog-post-502433679977004252": {
+      "primary": "premiacao-preoscar",
+      "categories": [
+        "premiacao-preoscar"
+      ],
+      "path": "/cinema-eacute-tudo-isso---blog/sylvester-stallone-sera-homenageado-com-o-premio-cecil-b-demille-do-globo-de-ouro-2027"
     },
     "blog-post-504376587748887906": {
       "primary": "novidade",
