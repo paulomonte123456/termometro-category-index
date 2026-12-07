@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T01:18:32.226Z",
+  "generatedAt": "2026-12-07T23:45:59.984Z",
   "posts": {
     "blog-post-101076228142832429": {
       "primary": "festival-de-veneza",
@@ -2739,6 +2739,13 @@
       ],
       "path": "/cinema-eacute-tudo-isso---blog/pecadores-e-uma-batalha-apos-a-outra-vencem-o-ace-eddie-awards-2026-o-premio-da-sociedade-dos-editores"
     },
+    "blog-post-427372482308631424": {
+      "primary": "premiacao-preoscar",
+      "categories": [
+        "premiacao-preoscar"
+      ],
+      "path": "/cinema-eacute-tudo-isso---blog/a-odisseia-lidera-com-14-indicacoes-no-seattle-film-critics-society-awards-2026-com-robert-pattinson-sendo-indicado-a-vilao-do-ano"
+    },
     "blog-post-427406723414333362": {
       "primary": "bastidores",
       "categories": [
@@ -3382,6 +3389,13 @@
         "cobertura-oscar"
       ],
       "path": "/cinema-eacute-tudo-isso---blog/em-uma-decisao-contraria-ao-governo-israel-escolhe-the-sea-sobre-um-menino-palestino-que-quer-ver-o-mar-como-o-seu-representante-ao-oscar-2026-de-melhor-filme-internacional"
+    },
+    "blog-post-518216677678030806": {
+      "primary": "cobertura-oscar",
+      "categories": [
+        "cobertura-oscar"
+      ],
+      "path": "/cinema-eacute-tudo-isso---blog/veja-o-documentario-naza-inteiro-de-graca-e-com-legendas-em-portugues"
     },
     "blog-post-520766205854871273": {
       "primary": "premiacao-preoscar",
@@ -4825,6 +4839,13 @@
       ],
       "path": "/cinema-eacute-tudo-isso---blog/netflix-divulga-novos-posteres-de-frankenstein-e-um-poster-muito-bonito-de-nos-trilhos-do-destino"
     },
+    "blog-post-698062175355238233": {
+      "primary": "premiacao-preoscar",
+      "categories": [
+        "premiacao-preoscar"
+      ],
+      "path": "/cinema-eacute-tudo-isso---blog/a-odisseia-lidera-com-9-indicacoes-o-globo-de-ouro-2027"
+    },
     "blog-post-700038523452266217": {
       "primary": "festival-de-cannes",
       "categories": [
@@ -5013,6 +5034,13 @@
         "novidade"
       ],
       "path": "/cinema-eacute-tudo-isso---blog/fernanda-torres-indicada-ao-oscar-por-ainda-estou-aqui-se-junta-a-willem-dafoe-no-filme-distopico-de-barbara-paz-cuddle"
+    },
+    "blog-post-726954727765993717": {
+      "primary": "especial",
+      "categories": [
+        "especial"
+      ],
+      "path": "/cinema-eacute-tudo-isso---blog/os-maiores-esnobados-e-as-maiores-surpresas-do-globo-de-ouro-2027"
     },
     "blog-post-727455911796562789": {
       "primary": "poster",
