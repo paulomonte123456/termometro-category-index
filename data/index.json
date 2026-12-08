@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T23:45:59.984Z",
+  "generatedAt": "2026-12-08T20:56:53.538Z",
   "posts": {
     "blog-post-101076228142832429": {
       "primary": "festival-de-veneza",
@@ -1920,6 +1920,13 @@
       ],
       "path": "/cinema-eacute-tudo-isso---blog/frankenstein-e-pecadores-lideram-com-3-vitorias-cada-o-astra-creative-arts-awards"
     },
+    "blog-post-324503526311629598": {
+      "primary": "premiacao-preoscar",
+      "categories": [
+        "premiacao-preoscar"
+      ],
+      "path": "/cinema-eacute-tudo-isso---blog/a-odisseia-vence-mais-uma-como-melhor-filme-e-andrew-scott-vence-como-melhor-ator-no-washington-dc-area-film-critics-awards-2026"
+    },
     "blog-post-324901915652982068": {
       "primary": "especial",
       "categories": [
@@ -3278,6 +3285,13 @@
       ],
       "path": "/cinema-eacute-tudo-isso---blog/andrew-garfield-lidera-uma-revolucao-nos-primeiros-poster-e-trailer-de-the-uprising"
     },
+    "blog-post-492399527595839827": {
+      "primary": "premiacao-preoscar",
+      "categories": [
+        "premiacao-preoscar"
+      ],
+      "path": "/cinema-eacute-tudo-isso---blog/com-alguns-titulos-muito-comentados-como-tudo-pode-ser-visto-conheca-os-indicados-ao-producers-guild-of-america-documentary-awards-2027"
+    },
     "blog-post-493363588338235802": {
       "primary": "festival-de-cannes",
       "categories": [
@@ -3417,6 +3431,13 @@
         "bastidores"
       ],
       "path": "/cinema-eacute-tudo-isso---blog/chefe-da-lionsgate-confirma-que-o-plano-e-comecar-a-gravar-a-sequencia-de-michael-ainda-em-2026"
+    },
+    "blog-post-522151970941245322": {
+      "primary": "in-memoriam",
+      "categories": [
+        "in-memoriam"
+      ],
+      "path": "/cinema-eacute-tudo-isso---blog/adeus-frank-miller"
     },
     "blog-post-524959783874562897": {
       "primary": "poster",
