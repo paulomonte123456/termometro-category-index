@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T20:56:53.538Z",
+  "generatedAt": "2026-12-09T19:24:22.005Z",
   "posts": {
     "blog-post-101076228142832429": {
       "primary": "festival-de-veneza",
@@ -2655,6 +2655,13 @@
       ],
       "path": "/cinema-eacute-tudo-isso---blog/laika-o-estudio-de-filmes-como-coraline-e-kubo-e-as-cordas-magicas-vai-receber-um-premio-tributo-no-gotham-awards-2026"
     },
+    "blog-post-415910232614545766": {
+      "primary": "premiacao-preoscar",
+      "categories": [
+        "premiacao-preoscar"
+      ],
+      "path": "/cinema-eacute-tudo-isso---blog/michael-vence-como-melhor-filme-e-leva-uma-grande-vitoria-no-african-american-film-critics-awards-2027"
+    },
     "blog-post-416090829126325426": {
       "primary": "urgente",
       "categories": [
@@ -2962,6 +2969,13 @@
         "premiacao-preoscar"
       ],
       "path": "/cinema-eacute-tudo-isso---blog/uma-batalha-apos-a-outra-lidera-com-13-indicacoes-no-utah-film-critics-association-awards-2025"
+    },
+    "blog-post-451723345887807310": {
+      "primary": "premiacao-preoscar",
+      "categories": [
+        "premiacao-preoscar"
+      ],
+      "path": "/cinema-eacute-tudo-isso---blog/a-odisseia-lidera-e-acampamento-miasma-adolescencia-sexo-e-morte-chama-atencao-com-indicacao-em-filme-e-direcao-no-chicago-film-critics-association-awards-2026"
     },
     "blog-post-452039371990961991": {
       "primary": "cobertura-oscar",
