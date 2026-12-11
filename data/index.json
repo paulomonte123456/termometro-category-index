@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T01:57:50.581Z",
+  "generatedAt": "2026-12-11T17:59:49.472Z",
   "posts": {
     "blog-post-101076228142832429": {
       "primary": "festival-de-veneza",
@@ -3684,6 +3684,13 @@
       ],
       "path": "/cinema-eacute-tudo-isso---blog/mesmo-ja-qualificado-para-o-oscar-por-ter-vencido-cannes-romenia-escolhe-fjord-como-seu-representante-ao-oscar-2027-de-melhor-filme-internacional"
     },
+    "blog-post-539139500462845622": {
+      "primary": "premiacao-preoscar",
+      "categories": [
+        "premiacao-preoscar"
+      ],
+      "path": "/cinema-eacute-tudo-isso---blog/alejandro-gonzalez-inarritu-diretor-de-digger-sera-o-primeiro-homenageado-com-spirit-of-independence-award-no-indie-spirit-awards"
+    },
     "blog-post-540823577691706562": {
       "primary": "cobertura-oscar",
       "categories": [
@@ -4208,6 +4215,13 @@
         "cobertura-oscar"
       ],
       "path": "/cinema-eacute-tudo-isso---blog/faltam-24-dias-para-o-oscar-2026"
+    },
+    "blog-post-600355335742550495": {
+      "primary": "premiacao-preoscar",
+      "categories": [
+        "premiacao-preoscar"
+      ],
+      "path": "/cinema-eacute-tudo-isso---blog/a-odisseia-e-a-bola-preta-lideram-as-indicacoes-do-san-francisco-bay-area-film-critics-circle-awards-2026"
     },
     "blog-post-602040763787134129": {
       "primary": "poster",
